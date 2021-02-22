@@ -5,4 +5,5 @@ curso 365 online[curso office 365 online](http://www.formadoresit.es/formacion-e
 [curso microsoft office 365](http://www.formadoresit.es/formacion-en-empresas/formacion/microsoft/cursos-office-365-madrid-barcelona-y-online/)
 [cursos fundae empresas](http://www.formadoresit.es/formacion-it-especializada/gestion-de-planes-de-formacion-y-empleo-fundae/)
 [fundae empresas organizadoras](http://www.formadoresit.es/formacion-it-especializada/gestion-de-planes-de-formacion-y-empleo-fundae)
+[entidades organizadoras fundae](http://www.formadoresit.es/formacion-it-especializada/gestion-de-planes-de-formacion-y-empleo-diagnostico/landing/)
 
