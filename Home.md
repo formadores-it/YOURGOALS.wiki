@@ -6,4 +6,5 @@ curso 365 online[curso office 365 online](http://www.formadoresit.es/formacion-e
 [cursos fundae empresas](http://www.formadoresit.es/formacion-it-especializada/gestion-de-planes-de-formacion-y-empleo-fundae/)
 [fundae empresas organizadoras](http://www.formadoresit.es/formacion-it-especializada/gestion-de-planes-de-formacion-y-empleo-fundae)
 [entidades organizadoras fundae](http://www.formadoresit.es/formacion-it-especializada/gestion-de-planes-de-formacion-y-empleo-diagnostico/landing/)
+[entidades organizadoras fundae](http://www.formadoresit.es/formacion-it-especializada/gestion-de-planes-de-formacion-y-empleo-diagnostico/landing/)
 
